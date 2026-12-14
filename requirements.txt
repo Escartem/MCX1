@@ -1,0 +1,6 @@
+httpx>=0.27
+cryptography>=43
+customtkinter>=5.2
+Pillow>=10
+numpy>=1.24
+msgpack>=1.0
